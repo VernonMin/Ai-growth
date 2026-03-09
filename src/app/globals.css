@@ -1,0 +1,350 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --font-sans:
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', ui-sans-serif,
+    system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono',
+    'Courier New', monospace;
+  --font-serif:
+    'Noto Serif SC', 'Songti SC', 'SimSun', ui-serif, Georgia, Cambria,
+    'Times New Roman', Times, serif;
+}
+
+:root {
+  --radius: 1.5rem;
+  --background: 220 13% 12%;
+  --foreground: 0 0% 100%;
+  --card: 220 13% 15%;
+  --card-foreground: 0 0% 100%;
+  --popover: 220 13% 15%;
+  --popover-foreground: 0 0% 100%;
+  --primary: 168 72% 43%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 13% 18%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 220 13% 18%;
+  --muted-foreground: 220 13% 65%;
+  --accent: 262 70% 50%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 72% 51%;
+  --border: 220 13% 22%;
+  --input: 220 13% 22%;
+  --ring: 168 72% 43%;
+  --chart-1: 168 72% 43%;
+  --chart-2: 262 70% 50%;
+  --chart-3: 190 78% 55%;
+  --chart-4: 220 13% 65%;
+  --chart-5: 0 0% 100%;
+  --sidebar: 220 13% 12%;
+  --sidebar-foreground: 0 0% 100%;
+  --sidebar-primary: 168 72% 43%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 220 13% 18%;
+  --sidebar-accent-foreground: 0 0% 100%;
+  --sidebar-border: 220 13% 22%;
+  --sidebar-ring: 168 72% 43%;
+}
+
+.dark {
+  --background: 220 13% 12%;
+  --foreground: 0 0% 100%;
+  --card: 220 13% 15%;
+  --card-foreground: 0 0% 100%;
+  --popover: 220 13% 15%;
+  --popover-foreground: 0 0% 100%;
+  --primary: 168 72% 43%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 13% 18%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 220 13% 18%;
+  --muted-foreground: 220 13% 65%;
+  --accent: 262 70% 50%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 72% 51%;
+  --border: 220 13% 22%;
+  --input: 220 13% 22%;
+  --ring: 168 72% 43%;
+  --chart-1: 168 72% 43%;
+  --chart-2: 262 70% 50%;
+  --chart-3: 190 78% 55%;
+  --chart-4: 220 13% 65%;
+  --chart-5: 0 0% 100%;
+  --sidebar: 220 13% 12%;
+  --sidebar-foreground: 0 0% 100%;
+  --sidebar-primary: 168 72% 43%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 220 13% 18%;
+  --sidebar-accent-foreground: 0 0% 100%;
+  --sidebar-border: 220 13% 22%;
+  --sidebar-ring: 168 72% 43%;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+body {
+  @apply font-sans;
+  background:
+    linear-gradient(rgba(26, 27, 30, 0.95), rgba(26, 27, 30, 0.95)),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 49px,
+      rgba(255, 255, 255, 0.03) 49px,
+      rgba(255, 255, 255, 0.03) 50px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 49px,
+      rgba(255, 255, 255, 0.03) 49px,
+      rgba(255, 255, 255, 0.03) 50px
+    );
+  background-attachment: fixed;
+  background-size: 100% 100%, 50px 50px, 50px 50px;
+}
+
+/* 简约科技风格样式 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* 科技感卡片样式 */
+.card-tech {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.card-tech:hover {
+  border-color: hsl(var(--primary));
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+/* 渐变主按钮样式 */
+.btn-primary-gradient {
+  background: linear-gradient(135deg, hsl(168, 72%, 43%) 0%, hsl(168, 72%, 35%) 100%);
+  color: white;
+  border-radius: 1.5rem;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(22, 159, 107, 0.3);
+}
+
+.btn-primary-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(22, 159, 107, 0.4);
+}
+
+/* 描边次按钮样式 */
+.btn-secondary-outline {
+  background: transparent;
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 1.5rem;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary-outline:hover {
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* 顶部导航样式 */
+.nav-top {
+  background: rgba(26, 27, 30, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid hsl(var(--border));
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+}
+
+.nav-item {
+  border-radius: 1rem;
+  padding: 0.5rem 1.25rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  color: hsl(var(--muted-foreground));
+}
+
+.nav-item:hover {
+  background: hsl(var(--secondary));
+  color: white;
+}
+
+.nav-item.active {
+  background: hsl(var(--primary));
+  color: white;
+}
+
+/* 进度卡片样式 */
+.progress-card {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 1.5rem;
+  padding: 1rem 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* 英雄区样式 */
+.hero-section {
+  padding: 6rem 1.5rem 4rem;
+  text-align: center;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: hsl(var(--secondary));
+  border-radius: 1rem;
+  font-size: 0.875rem;
+  color: hsl(var(--muted-foreground));
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 1.5rem 0 1rem;
+  background: linear-gradient(135deg, #ffffff 0%, #a8a8a8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  font-size: 1.125rem;
+  color: hsl(var(--muted-foreground));
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  line-height: 1.6;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* 搜索框样式 */
+.search-box {
+  background: hsl(var(--secondary));
+  border: 1px solid hsl(var(--border));
+  border-radius: 1rem;
+  padding: 0.625rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: hsl(var(--muted-foreground));
+  width: 240px;
+  transition: all 0.2s ease;
+}
+
+.search-box:focus-within {
+  border-color: hsl(var(--primary));
+  color: white;
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  width: 100%;
+  font-size: 0.875rem;
+}
+
+.search-box input::placeholder {
+  color: hsl(var(--muted-foreground));
+}
+
+/* 简约图标样式 */
+.icon-tech {
+  transition: all 0.2s ease;
+}
+
+.icon-tech:hover {
+  opacity: 0.8;
+}
+
+/* 网格背景 */
+.bg-grid {
+  background-image: 
+    linear-gradient(to right, hsl(var(--border)) 1px, transparent 1px),
+    linear-gradient(to bottom, hsl(var(--border)) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
