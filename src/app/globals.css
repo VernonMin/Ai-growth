@@ -54,73 +54,101 @@
     'Times New Roman', Times, serif;
 }
 
+/* ═══════════════════════════════════════════
+   CYBERPUNK COLOR PALETTE
+   ═══════════════════════════════════════════ */
 :root {
-  --radius: 1.5rem;
-  --background: 220 13% 12%;
-  --foreground: 0 0% 100%;
-  --card: 220 13% 15%;
-  --card-foreground: 0 0% 100%;
-  --popover: 220 13% 15%;
-  --popover-foreground: 0 0% 100%;
-  --primary: 168 72% 43%;
-  --primary-foreground: 0 0% 100%;
-  --secondary: 220 13% 18%;
-  --secondary-foreground: 0 0% 100%;
-  --muted: 220 13% 18%;
-  --muted-foreground: 220 13% 65%;
-  --accent: 262 70% 50%;
+  --radius: 0.25rem;
+
+  /* Deep space background */
+  --background: 230 30% 4%;
+  --foreground: 190 15% 90%;
+  --card: 230 28% 7%;
+  --card-foreground: 190 15% 90%;
+  --popover: 230 28% 7%;
+  --popover-foreground: 190 15% 90%;
+
+  /* Neon Cyan - primary */
+  --primary: 180 100% 50%;
+  --primary-foreground: 230 30% 4%;
+
+  /* Deep Purple - secondary */
+  --secondary: 260 30% 12%;
+  --secondary-foreground: 190 15% 90%;
+
+  --muted: 230 20% 10%;
+  --muted-foreground: 210 12% 50%;
+
+  /* Neon Magenta - accent */
+  --accent: 300 100% 58%;
   --accent-foreground: 0 0% 100%;
-  --destructive: 0 72% 51%;
-  --border: 220 13% 22%;
-  --input: 220 13% 22%;
-  --ring: 168 72% 43%;
-  --chart-1: 168 72% 43%;
-  --chart-2: 262 70% 50%;
-  --chart-3: 190 78% 55%;
-  --chart-4: 220 13% 65%;
-  --chart-5: 0 0% 100%;
-  --sidebar: 220 13% 12%;
-  --sidebar-foreground: 0 0% 100%;
-  --sidebar-primary: 168 72% 43%;
-  --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 220 13% 18%;
-  --sidebar-accent-foreground: 0 0% 100%;
-  --sidebar-border: 220 13% 22%;
-  --sidebar-ring: 168 72% 43%;
+
+  --destructive: 0 100% 55%;
+
+  /* Neon cyan border */
+  --border: 180 60% 18%;
+  --input: 230 28% 10%;
+  --ring: 180 100% 50%;
+
+  /* Neon chart colors */
+  --chart-1: 180 100% 50%;
+  --chart-2: 300 100% 58%;
+  --chart-3: 120 100% 45%;
+  --chart-4: 60 100% 50%;
+  --chart-5: 30 100% 55%;
+
+  /* Sidebar */
+  --sidebar: 230 30% 4%;
+  --sidebar-foreground: 190 15% 90%;
+  --sidebar-primary: 180 100% 50%;
+  --sidebar-primary-foreground: 230 30% 4%;
+  --sidebar-accent: 260 30% 12%;
+  --sidebar-accent-foreground: 190 15% 90%;
+  --sidebar-border: 180 60% 18%;
+  --sidebar-ring: 180 100% 50%;
+
+  /* Custom cyberpunk tokens */
+  --neon-cyan: #00ffff;
+  --neon-magenta: #ff00ff;
+  --neon-green: #00ff41;
+  --neon-yellow: #ffff00;
+  --neon-purple: #7b2fff;
+  --dark-void: #05080f;
+  --card-surface: #090d1a;
 }
 
 .dark {
-  --background: 220 13% 12%;
-  --foreground: 0 0% 100%;
-  --card: 220 13% 15%;
-  --card-foreground: 0 0% 100%;
-  --popover: 220 13% 15%;
-  --popover-foreground: 0 0% 100%;
-  --primary: 168 72% 43%;
-  --primary-foreground: 0 0% 100%;
-  --secondary: 220 13% 18%;
-  --secondary-foreground: 0 0% 100%;
-  --muted: 220 13% 18%;
-  --muted-foreground: 220 13% 65%;
-  --accent: 262 70% 50%;
+  --background: 230 30% 4%;
+  --foreground: 190 15% 90%;
+  --card: 230 28% 7%;
+  --card-foreground: 190 15% 90%;
+  --popover: 230 28% 7%;
+  --popover-foreground: 190 15% 90%;
+  --primary: 180 100% 50%;
+  --primary-foreground: 230 30% 4%;
+  --secondary: 260 30% 12%;
+  --secondary-foreground: 190 15% 90%;
+  --muted: 230 20% 10%;
+  --muted-foreground: 210 12% 50%;
+  --accent: 300 100% 58%;
   --accent-foreground: 0 0% 100%;
-  --destructive: 0 72% 51%;
-  --border: 220 13% 22%;
-  --input: 220 13% 22%;
-  --ring: 168 72% 43%;
-  --chart-1: 168 72% 43%;
-  --chart-2: 262 70% 50%;
-  --chart-3: 190 78% 55%;
-  --chart-4: 220 13% 65%;
-  --chart-5: 0 0% 100%;
-  --sidebar: 220 13% 12%;
-  --sidebar-foreground: 0 0% 100%;
-  --sidebar-primary: 168 72% 43%;
-  --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 220 13% 18%;
-  --sidebar-accent-foreground: 0 0% 100%;
-  --sidebar-border: 220 13% 22%;
-  --sidebar-ring: 168 72% 43%;
+  --destructive: 0 100% 55%;
+  --border: 180 60% 18%;
+  --input: 230 28% 10%;
+  --ring: 180 100% 50%;
+  --chart-1: 180 100% 50%;
+  --chart-2: 300 100% 58%;
+  --chart-3: 120 100% 45%;
+  --chart-4: 60 100% 50%;
+  --chart-5: 30 100% 55%;
+  --sidebar: 230 30% 4%;
+  --sidebar-foreground: 190 15% 90%;
+  --sidebar-primary: 180 100% 50%;
+  --sidebar-primary-foreground: 230 30% 4%;
+  --sidebar-accent: 260 30% 12%;
+  --sidebar-accent-foreground: 190 15% 90%;
+  --sidebar-border: 180 60% 18%;
+  --sidebar-ring: 180 100% 50%;
 }
 
 @layer base {
@@ -132,146 +160,355 @@
   }
 }
 
+/* ═══════════════════════════════════════════
+   CYBERPUNK BODY & BACKGROUND
+   ═══════════════════════════════════════════ */
 body {
   @apply font-sans;
-  background:
-    linear-gradient(rgba(26, 27, 30, 0.95), rgba(26, 27, 30, 0.95)),
-    repeating-linear-gradient(
-      0deg,
-      transparent,
-      transparent 49px,
-      rgba(255, 255, 255, 0.03) 49px,
-      rgba(255, 255, 255, 0.03) 50px
-    ),
-    repeating-linear-gradient(
-      90deg,
-      transparent,
-      transparent 49px,
-      rgba(255, 255, 255, 0.03) 49px,
-      rgba(255, 255, 255, 0.03) 50px
-    );
+  background-color: #05080f;
+  background-image:
+    /* Fine cyan grid */
+    linear-gradient(rgba(0, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 255, 0.03) 1px, transparent 1px),
+    /* Coarse grid */
+    linear-gradient(rgba(0, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 20px 20px, 20px 20px, 100px 100px, 100px 100px;
   background-attachment: fixed;
-  background-size: 100% 100%, 50px 50px, 50px 50px;
 }
 
-/* 简约科技风格样式 */
+/* Scanline overlay */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 3px,
+    rgba(0, 0, 0, 0.08) 3px,
+    rgba(0, 0, 0, 0.08) 4px
+  );
+  pointer-events: none;
+  z-index: 9998;
+}
+
+/* ═══════════════════════════════════════════
+   CYBERPUNK ANIMATIONS
+   ═══════════════════════════════════════════ */
 @keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes neon-pulse {
+  0%, 100% {
+    box-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px rgba(0, 255, 255, 0.4);
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+  50% {
+    box-shadow: 0 0 10px #00ffff, 0 0 25px #00ffff, 0 0 50px rgba(0, 255, 255, 0.3);
   }
 }
 
+@keyframes neon-pulse-magenta {
+  0%, 100% {
+    box-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff, 0 0 20px rgba(255, 0, 255, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 10px #ff00ff, 0 0 25px #ff00ff, 0 0 50px rgba(255, 0, 255, 0.3);
+  }
+}
+
+@keyframes glitch-text {
+  0%, 90%, 100% {
+    transform: none;
+    text-shadow: 0 0 20px rgba(0, 255, 255, 0.5), 0 0 40px rgba(0, 255, 255, 0.2);
+  }
+  92% {
+    transform: skewX(-2deg) translateX(-3px);
+    text-shadow: -3px 0 #ff00ff, 3px 0 #00ffff;
+  }
+  94% {
+    transform: skewX(2deg) translateX(3px);
+    text-shadow: 3px 0 #ff00ff, -3px 0 #00ffff;
+  }
+  96% {
+    transform: skewX(-1deg) translateX(-2px);
+    text-shadow: -2px 0 #ff00ff, 2px 0 #00ffff;
+  }
+  98% {
+    transform: none;
+    text-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+  }
+}
+
+@keyframes flicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+  20%, 24%, 55% { opacity: 0.6; }
+}
+
+@keyframes cyber-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes cyber-scan {
+  0% { transform: translateY(-100%); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(100vh); opacity: 0; }
+}
+
+@keyframes border-flow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes data-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* ═══════════════════════════════════════════
+   UTILITY ANIMATION CLASSES
+   ═══════════════════════════════════════════ */
 .animate-fade-in {
-  animation: fadeIn 0.3s ease-out;
+  animation: fadeIn 0.4s ease-out;
 }
 
-/* 科技感卡片样式 */
+.animate-neon-pulse {
+  animation: neon-pulse 2s ease-in-out infinite;
+}
+
+.animate-flicker {
+  animation: flicker 5s linear infinite;
+}
+
+.animate-cyber-float {
+  animation: cyber-float 3s ease-in-out infinite;
+}
+
+/* ═══════════════════════════════════════════
+   CYBERPUNK CARD
+   ═══════════════════════════════════════════ */
 .card-tech {
-  background: hsl(var(--card));
-  border: 1px solid hsl(var(--border));
-  border-radius: 1.5rem;
+  background: rgba(9, 13, 26, 0.92);
+  border: 1px solid rgba(0, 255, 255, 0.18);
+  border-radius: 0.25rem;
   transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Top-right corner cut */
+.card-tech::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  width: 18px;
+  height: 18px;
+  background: #05080f;
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+  z-index: 1;
+}
+
+/* Corner tick */
+.card-tech::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 18px;
+  height: 18px;
+  border-top: 1px solid rgba(0, 255, 255, 0.5);
+  border-right: 1px solid rgba(0, 255, 255, 0.5);
+  pointer-events: none;
+  z-index: 2;
 }
 
 .card-tech:hover {
-  border-color: hsl(var(--primary));
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
-  transform: translateY(-2px);
+  border-color: rgba(0, 255, 255, 0.5);
+  box-shadow:
+    0 0 15px rgba(0, 255, 255, 0.12),
+    0 0 30px rgba(0, 255, 255, 0.05),
+    inset 0 0 20px rgba(0, 255, 255, 0.03);
+  transform: translateY(-3px);
 }
 
-/* 渐变主按钮样式 */
+.card-tech:hover::after {
+  border-color: rgba(0, 255, 255, 0.9);
+  box-shadow: 2px -2px 8px rgba(0, 255, 255, 0.4);
+}
+
+/* ═══════════════════════════════════════════
+   CYBERPUNK BUTTONS
+   ═══════════════════════════════════════════ */
 .btn-primary-gradient {
-  background: linear-gradient(135deg, hsl(168, 72%, 43%) 0%, hsl(168, 72%, 35%) 100%);
-  color: white;
-  border-radius: 1.5rem;
+  background: linear-gradient(135deg, rgba(0, 255, 255, 0.12), rgba(0, 255, 255, 0.04));
+  color: #00ffff;
+  border: 1px solid #00ffff;
+  border-radius: 0.125rem;
   font-weight: 600;
   padding: 0.75rem 2rem;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 15px rgba(22, 159, 107, 0.3);
+  box-shadow: 0 0 12px rgba(0, 255, 255, 0.25), inset 0 0 12px rgba(0, 255, 255, 0.04);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-family: var(--font-mono);
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+  position: relative;
+  cursor: pointer;
 }
 
 .btn-primary-gradient:hover {
+  background: rgba(0, 255, 255, 0.18);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.5), inset 0 0 20px rgba(0, 255, 255, 0.08);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(22, 159, 107, 0.4);
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
 }
 
-/* 描边次按钮样式 */
 .btn-secondary-outline {
   background: transparent;
-  color: white;
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  border-radius: 1.5rem;
+  color: #ff00ff;
+  border: 1px solid #ff00ff;
+  border-radius: 0.125rem;
   font-weight: 600;
   padding: 0.75rem 2rem;
   transition: all 0.3s ease;
+  box-shadow: 0 0 12px rgba(255, 0, 255, 0.2);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-family: var(--font-mono);
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+  cursor: pointer;
 }
 
 .btn-secondary-outline:hover {
-  border-color: rgba(255, 255, 255, 0.6);
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(255, 0, 255, 0.1);
+  box-shadow: 0 0 25px rgba(255, 0, 255, 0.45);
+  transform: translateY(-2px);
+  text-shadow: 0 0 10px rgba(255, 0, 255, 0.8);
 }
 
-/* 顶部导航样式 */
+/* ═══════════════════════════════════════════
+   CYBERPUNK NAVIGATION
+   ═══════════════════════════════════════════ */
 .nav-top {
-  background: rgba(26, 27, 30, 0.95);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid hsl(var(--border));
+  background: rgba(5, 8, 15, 0.96);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(0, 255, 255, 0.15);
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   z-index: 50;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.08);
+}
+
+/* Neon gradient line at bottom of nav */
+.nav-top::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #00ffff, #ff00ff, #00ffff, transparent);
+  background-size: 200% 100%;
+  animation: border-flow 4s linear infinite;
+  opacity: 0.7;
 }
 
 .nav-item {
-  border-radius: 1rem;
-  padding: 0.5rem 1.25rem;
+  border-radius: 0.125rem;
+  padding: 0.4rem 0.875rem;
   font-weight: 500;
   transition: all 0.2s ease;
-  color: hsl(var(--muted-foreground));
+  color: rgba(200, 230, 235, 0.5);
+  font-size: 0.8rem;
+  position: relative;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-family: var(--font-mono);
 }
 
 .nav-item:hover {
-  background: hsl(var(--secondary));
-  color: white;
+  color: #00ffff;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+  background: rgba(0, 255, 255, 0.05);
 }
 
 .nav-item.active {
-  background: hsl(var(--primary));
-  color: white;
+  color: #00ffff;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.9);
+  background: rgba(0, 255, 255, 0.08);
+  border: 1px solid rgba(0, 255, 255, 0.25);
 }
 
-/* 进度卡片样式 */
+.nav-item.active::before {
+  content: '>';
+  position: absolute;
+  left: 0.25rem;
+  color: #00ffff;
+  opacity: 0.7;
+  font-size: 0.65rem;
+}
+
+/* ═══════════════════════════════════════════
+   PROGRESS CARD (HUD STYLE)
+   ═══════════════════════════════════════════ */
 .progress-card {
-  background: hsl(var(--card));
-  border: 1px solid hsl(var(--border));
-  border-radius: 1.5rem;
-  padding: 1rem 1.5rem;
+  background: rgba(9, 13, 26, 0.9);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  border-radius: 0.25rem;
+  padding: 0.6rem 1.25rem;
   display: inline-flex;
   align-items: center;
   gap: 1rem;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.08);
 }
 
-/* 英雄区样式 */
+/* ═══════════════════════════════════════════
+   HERO SECTION
+   ═══════════════════════════════════════════ */
 .hero-section {
-  padding: 6rem 1.5rem 4rem;
+  padding: 7rem 1.5rem 5rem;
   text-align: center;
+  position: relative;
+}
+
+/* Horizontal neon line */
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 6rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70%;
+  max-width: 700px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.4), transparent);
+  pointer-events: none;
 }
 
 .hero-badge {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.5rem 1rem;
-  background: hsl(var(--secondary));
-  border-radius: 1rem;
-  font-size: 0.875rem;
-  color: hsl(var(--muted-foreground));
+  padding: 0.375rem 1rem;
+  background: rgba(0, 255, 255, 0.07);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  border-radius: 0.125rem;
+  font-size: 0.78rem;
+  color: #00ffff;
+  font-family: var(--font-mono);
+  letter-spacing: 0.08em;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
 }
 
 .hero-title {
@@ -279,72 +516,200 @@ body {
   font-weight: 700;
   line-height: 1.2;
   margin: 1.5rem 0 1rem;
-  background: linear-gradient(135deg, #ffffff 0%, #a8a8a8 100%);
+  background: linear-gradient(135deg, #00ffff 0%, #e8f4ff 40%, #ff00ff 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  animation: glitch-text 6s ease-in-out infinite;
 }
 
 .hero-subtitle {
-  font-size: 1.125rem;
-  color: hsl(var(--muted-foreground));
+  font-size: 1.05rem;
+  color: rgba(180, 220, 230, 0.55);
   max-width: 600px;
   margin: 0 auto 2rem;
-  line-height: 1.6;
+  line-height: 1.7;
+  font-family: var(--font-mono);
+  letter-spacing: 0.02em;
 }
 
 .hero-actions {
   display: flex;
-  gap: 1rem;
+  gap: 1.5rem;
   justify-content: center;
   flex-wrap: wrap;
 }
 
-/* 搜索框样式 */
+/* ═══════════════════════════════════════════
+   SEARCH BOX
+   ═══════════════════════════════════════════ */
 .search-box {
-  background: hsl(var(--secondary));
-  border: 1px solid hsl(var(--border));
-  border-radius: 1rem;
-  padding: 0.625rem 1rem;
+  background: rgba(9, 13, 26, 0.9);
+  border: 1px solid rgba(0, 255, 255, 0.18);
+  border-radius: 0.125rem;
+  padding: 0.5rem 0.875rem;
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  color: hsl(var(--muted-foreground));
+  color: rgba(0, 255, 255, 0.4);
   width: 240px;
-  transition: all 0.2s ease;
+  transition: all 0.25s ease;
 }
 
 .search-box:focus-within {
-  border-color: hsl(var(--primary));
-  color: white;
+  border-color: rgba(0, 255, 255, 0.6);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.15);
+  color: #00ffff;
 }
 
 .search-box input {
   background: transparent;
   border: none;
   outline: none;
-  color: white;
+  color: rgba(200, 235, 240, 0.9);
   width: 100%;
-  font-size: 0.875rem;
+  font-size: 0.8rem;
+  font-family: var(--font-mono);
 }
 
 .search-box input::placeholder {
-  color: hsl(var(--muted-foreground));
+  color: rgba(0, 255, 255, 0.25);
+  font-size: 0.78rem;
 }
 
-/* 简约图标样式 */
+/* ═══════════════════════════════════════════
+   ICON TECH
+   ═══════════════════════════════════════════ */
 .icon-tech {
   transition: all 0.2s ease;
 }
 
 .icon-tech:hover {
-  opacity: 0.8;
+  filter: drop-shadow(0 0 6px currentColor);
 }
 
-/* 网格背景 */
+/* ═══════════════════════════════════════════
+   GRID BACKGROUND
+   ═══════════════════════════════════════════ */
 .bg-grid {
-  background-image: 
-    linear-gradient(to right, hsl(var(--border)) 1px, transparent 1px),
-    linear-gradient(to bottom, hsl(var(--border)) 1px, transparent 1px);
+  background-image:
+    linear-gradient(rgba(0, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 255, 0.05) 1px, transparent 1px);
   background-size: 40px 40px;
+}
+
+/* ═══════════════════════════════════════════
+   CYBERPUNK UTILITY CLASSES
+   ═══════════════════════════════════════════ */
+.neon-cyan {
+  color: #00ffff;
+  text-shadow: 0 0 8px rgba(0, 255, 255, 0.8);
+}
+
+.neon-magenta {
+  color: #ff00ff;
+  text-shadow: 0 0 8px rgba(255, 0, 255, 0.8);
+}
+
+.neon-border-cyan {
+  border: 1px solid rgba(0, 255, 255, 0.35);
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.12), inset 0 0 10px rgba(0, 255, 255, 0.04);
+}
+
+/* Cyberpunk data tag */
+.cyber-tag {
+  display: inline-block;
+  padding: 0.1rem 0.5rem;
+  background: rgba(0, 255, 255, 0.08);
+  border: 1px solid rgba(0, 255, 255, 0.25);
+  font-size: 0.68rem;
+  font-family: var(--font-mono);
+  color: #00ffff;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 0;
+}
+
+.cyber-tag-magenta {
+  display: inline-block;
+  padding: 0.1rem 0.5rem;
+  background: rgba(255, 0, 255, 0.08);
+  border: 1px solid rgba(255, 0, 255, 0.25);
+  font-size: 0.68rem;
+  font-family: var(--font-mono);
+  color: #ff00ff;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 0;
+}
+
+/* Blinking cursor */
+.cursor-blink::after {
+  content: '█';
+  animation: data-blink 1s step-end infinite;
+  color: #00ffff;
+  margin-left: 2px;
+}
+
+/* Neon icon container */
+.icon-neon-cyan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 255, 255, 0.08);
+  border: 1px solid rgba(0, 255, 255, 0.25);
+  border-radius: 0.125rem;
+  color: #00ffff;
+  box-shadow: 0 0 8px rgba(0, 255, 255, 0.15), inset 0 0 8px rgba(0, 255, 255, 0.05);
+}
+
+.icon-neon-magenta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 0, 255, 0.08);
+  border: 1px solid rgba(255, 0, 255, 0.25);
+  border-radius: 0.125rem;
+  color: #ff00ff;
+  box-shadow: 0 0 8px rgba(255, 0, 255, 0.15), inset 0 0 8px rgba(255, 0, 255, 0.05);
+}
+
+/* Neon progress bar */
+.neon-progress {
+  height: 4px;
+  background: rgba(0, 255, 255, 0.1);
+  border-radius: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.neon-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00ffff, #ff00ff);
+  box-shadow: 0 0 8px rgba(0, 255, 255, 0.6);
+  border-radius: 0;
+  position: relative;
+}
+
+/* Section heading decoration */
+.cyber-heading {
+  position: relative;
+  display: inline-block;
+}
+
+.cyber-heading::before {
+  content: '//';
+  color: rgba(0, 255, 255, 0.4);
+  font-family: var(--font-mono);
+  font-size: 0.75em;
+  margin-right: 0.5rem;
+  font-weight: 400;
+}
+
+/* Horizontal neon divider */
+.neon-divider {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.4), rgba(255, 0, 255, 0.4), transparent);
+  margin: 2rem 0;
 }
